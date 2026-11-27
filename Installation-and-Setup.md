@@ -1,0 +1,32 @@
+**English** · [Español](Installation-and-Setup-es)
+
+# Installation & Setup
+
+---
+
+## Install
+
+1. Download the latest installer from [Releases](https://github.com/CyberGems/CyberPDF/releases/latest).
+2. Run `CyberPDF-Setup-<version>.exe`. It needs no administrator rights and can associate `.pdf` files with CyberPDF.
+3. Launch CyberPDF. The published build is self-contained, so no .NET runtime is needed.
+
+---
+
+## Portable build
+
+Download `CyberPDF-<version>-Portable-win-x64.zip`, extract it to any folder and run `CyberPDF.exe`. Settings stay beside the executable, so the folder can travel on a USB drive.
+
+---
+
+## Windows SmartScreen
+
+Windows may warn the first time you run the installer because the app is not code-signed yet. This is expected for an unsigned hobby app. Verify the SHA-256 checksum in the release notes, inspect the public source if you want, and see the [code signing policy](https://github.com/CyberGems/.github/blob/main/CODE_SIGNING.md). When Smart App Control is on, Windows refuses unsigned programs.
+
+---
+
+## First-run settings
+
+- Choose Default, Gray or Light theme.
+- Switch between English and Spanish in Settings.
+- Set CyberPDF as the default PDF reader from Settings or the installer.
+- Open a PDF with `Ctrl+O`, drag it into the window, or pass a path on the command line.

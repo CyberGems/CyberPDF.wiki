@@ -1,0 +1,34 @@
+**English** · [Español](Keyboard-Shortcuts-es)
+
+# Keyboard Shortcuts
+
+| Keys | Action |
+|---|---|
+| `Ctrl+O` | Open a document |
+| `Ctrl++ / Ctrl+- / Ctrl+Wheel` | Zoom in / out |
+| `Ctrl+0` | Actual size |
+| `Ctrl+R` | Rotate clockwise |
+| `Alt+R` | Rotate counterclockwise |
+| `Alt+W` | Fit width |
+| `Alt+P` | Fit whole page |
+| `Alt+H` | Toggle hand / select tool |
+| `Alt+N` | Toggle dark page mode |
+| `Alt+T` | Change theme |
+| `Ctrl+F` | Search in the document |
+| `Ctrl+G` | Go to page |
+| `Ctrl+P` | Print |
+| `Ctrl+D` | Document properties |
+| `F4` | Thumbnails and bookmarks |
+| `F5` | Reload document |
+| `F3` | Next match |
+| `Shift+F3` | Previous match |
+| `Ctrl+C` | Copy the selection |
+| `Ctrl+A` | Select the current page |
+| `Alt+M` | Highlight the selection |
+| `Ctrl+B` | Toggle bookmark on current page |
+| `Ctrl+T` | Open a new start tab |
+| `Ctrl+Tab` | Next open tab |
+| `Ctrl+W` | Close active tab or window |
+| `F11` | Maximize / restore |
+| `Page Up / Page Down` | Scroll a screen or step page |
+| `Home / End` | Start / end of document |

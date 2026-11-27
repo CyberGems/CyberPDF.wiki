@@ -1,0 +1,34 @@
+[English](Keyboard-Shortcuts) · **Español**
+
+# Atajos de teclado
+
+| Teclas | Acción |
+|---|---|
+| `Ctrl+O` | Abrir un documento |
+| `Ctrl++ / Ctrl+- / Ctrl+Rueda` | Acercar / alejar |
+| `Ctrl+0` | Tamaño real |
+| `Ctrl+R` | Girar en sentido horario |
+| `Alt+R` | Girar en sentido antihorario |
+| `Alt+W` | Ajustar al ancho |
+| `Alt+P` | Ajustar página completa |
+| `Alt+H` | Alternar herramienta mano / selección |
+| `Alt+N` | Alternar modo nocturno de página |
+| `Alt+T` | Cambiar tema |
+| `Ctrl+F` | Buscar en el documento |
+| `Ctrl+G` | Ir a página |
+| `Ctrl+P` | Imprimir |
+| `Ctrl+D` | Propiedades del documento |
+| `F4` | Miniaturas y marcadores |
+| `F5` | Recargar documento |
+| `F3` | Siguiente coincidencia |
+| `Shift+F3` | Coincidencia anterior |
+| `Ctrl+C` | Copiar la selección |
+| `Ctrl+A` | Seleccionar la página actual |
+| `Alt+M` | Resaltar la selección |
+| `Ctrl+B` | Alternar marcador en la página actual |
+| `Ctrl+T` | Abrir una nueva pestaña de inicio |
+| `Ctrl+Tab` | Siguiente pestaña abierta |
+| `Ctrl+W` | Cerrar pestaña activa o ventana |
+| `F11` | Maximizar / restaurar |
+| `Av Pág / Re Pág` | Desplazar una pantalla o cambiar de página |
+| `Inicio / Fin` | Principio / final del documento |

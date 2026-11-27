@@ -1,0 +1,1 @@
+CyberPDF is free and open source software licensed under [GPLv3](https://github.com/CyberGems/CyberPDF/blob/main/LICENSE). Made by [CyberGems](https://cybergems.org/). · CyberPDF es software libre y de código abierto con licencia [GPLv3](https://github.com/CyberGems/CyberPDF/blob/main/LICENSE), creado por [CyberGems](https://cybergems.org/).

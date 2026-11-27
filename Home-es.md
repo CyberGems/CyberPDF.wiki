@@ -1,0 +1,36 @@
+[English](Home) · **Español**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CyberGems/CyberPDF/main/src/CyberPDF.UI/Assets/CyberPDF.png" width="120" alt="Logo de CyberPDF" />
+</p>
+
+<h1 align="center">¡Bienvenido a la Wiki de CyberPDF!</h1>
+
+**CyberPDF** es un lector de PDF rápido y ligero para Windows basado en PDFium de Chromium. Abre varios PDF en pestañas, genera las páginas en franjas horizontales y conserva por documento los resaltados, marcadores, página, zoom y rotación. Incluye tres temas y cambio de idioma español e inglés en vivo.
+
+Aquí puedes aprender sobre las funciones y el uso detallado de CyberPDF.
+
+> ¿Es tu primera vez? Empieza con [Cómo se usa CyberPDF](How-Do-You-Use-es) para ver ejemplos sencillos.
+
+---
+
+## Funciones principales de un vistazo
+
+| Función | Descripción |
+|---|---|
+| **Pestañas** | Varios documentos en una ventana, con pestaña de inicio para archivos recientes |
+| **Modos de lectura** | Continuo, página única y dos páginas, más filtro nocturno de página |
+| **Anotaciones** | Resaltados en cuatro colores y marcadores personales, guardados localmente |
+| **Búsqueda** | Buscador flotante con mayúsculas y palabra completa |
+| **Navegación** | Miniaturas, índice, salto de página y barra de estado interactiva |
+| **Impresión** | Diálogo nativo de impresión y propiedades del documento |
+| **Bilingüe** | Cambio de español e inglés en vivo y tres temas |
+
+---
+
+## ¿Qué leer ahora?
+
+- [Cómo se usa CyberPDF](How-Do-You-Use-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Atajos de teclado](Keyboard-Shortcuts-es)
+- [Preguntas frecuentes](FAQ-es)
