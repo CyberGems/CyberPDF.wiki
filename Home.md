@@ -24,6 +24,7 @@ Here you can learn about the functions and detailed usage of CyberPDF.
 | **Search** | Floating search pill with match case and whole word options |
 | **Navigation** | Thumbnails, document outline, page jump and interactive status bar |
 | **Printing** | Native print dialog and document properties |
+| **Tray & About** | System tray quick menu, update check, and CyberGems suite links |
 | **Bilingual** | Live English and Spanish switching, three themes |
 
 ---

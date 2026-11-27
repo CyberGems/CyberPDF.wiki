@@ -18,7 +18,13 @@ In `%LOCALAPPDATA%\CyberPDF\annotations.json`, per document. They are local file
 
 ## Can CyberPDF be my default PDF reader?
 
-Yes. Open Settings and enable the default reader option. The installer also offers to associate `.pdf` files.
+Yes. Open Settings and click **Set CyberPDF as default PDF reader**; if Windows currently locks `.pdf` to another app, Windows Default Apps opens so you can confirm in one click. The installer also keeps `.pdf` association checked by default.
+
+---
+
+## How do I check for updates or inspect diagnostics?
+
+Open **Settings menu -> About...** (or click **Check for Update...** in the system tray menu). The About dialog checks GitHub Releases, lets you copy system diagnostics in one click, and links to the rest of the CyberGems suite.
 
 ---
 

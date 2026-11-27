@@ -7,14 +7,14 @@
 ## Instalar
 
 1. Descarga el último instalador desde [Versiones](https://github.com/CyberGems/CyberPDF/releases/latest).
-2. Ejecuta `CyberPDF-Setup-<version>.exe`. No necesita permisos de administrador y puede asociar los archivos `.pdf` con CyberPDF.
+2. Ejecuta `CyberPDF-Setup-{version}.exe`. No necesita permisos de administrador y ofrece establecer CyberPDF como lector de PDF predeterminado (marcado por defecto).
 3. Inicia CyberPDF. La compilación publicada es autocontenida, así que no hace falta el runtime de .NET.
 
 ---
 
 ## Versión portátil
 
-Descarga `CyberPDF-<version>-Portable-win-x64.zip`, descomprímela en cualquier carpeta y ejecuta `CyberPDF.exe`. Los ajustes se quedan junto al ejecutable, así que la carpeta puede viajar en un USB.
+Descarga `CyberPDF-{version}-Portable-win-x64.zip`, descomprímela en cualquier carpeta y ejecuta `CyberPDF.exe`. Los ajustes se quedan junto al ejecutable, así que la carpeta puede viajar en un USB.
 
 ---
 

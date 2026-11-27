@@ -18,7 +18,13 @@ En `%LOCALAPPDATA%\CyberPDF\annotations.json`, por documento. Son archivos local
 
 ## ¿Puedo usar CyberPDF como lector de PDF predeterminado?
 
-Sí. Abre Ajustes y activa la opción de lector predeterminado. El instalador también ofrece asociar los archivos `.pdf`.
+Sí. Abre Ajustes y haz clic en **Establecer CyberPDF como lector predeterminado**; si Windows tiene fijado otro lector para `.pdf`, se abrirá Aplicaciones predeterminadas para confirmarlo en un clic. El instalador también mantiene marcada esta opción por defecto.
+
+---
+
+## ¿Cómo busco actualizaciones o copio información de diagnóstico?
+
+Abre **Menú de Ajustes -> Acerca de...** (o elige **Buscar actualizaciones...** en el menú de la bandeja del sistema). El diálogo Acerca de consulta GitHub Releases, permite copiar los datos de diagnóstico en un clic y enlaza con el resto de la suite CyberGems.
 
 ---
 

@@ -7,14 +7,14 @@
 ## Install
 
 1. Download the latest installer from [Releases](https://github.com/CyberGems/CyberPDF/releases/latest).
-2. Run `CyberPDF-Setup-<version>.exe`. It needs no administrator rights and can associate `.pdf` files with CyberPDF.
+2. Run `CyberPDF-Setup-{version}.exe`. It needs no administrator rights and offers to set CyberPDF as your default PDF reader (checked by default).
 3. Launch CyberPDF. The published build is self-contained, so no .NET runtime is needed.
 
 ---
 
 ## Portable build
 
-Download `CyberPDF-<version>-Portable-win-x64.zip`, extract it to any folder and run `CyberPDF.exe`. Settings stay beside the executable, so the folder can travel on a USB drive.
+Download `CyberPDF-{version}-Portable-win-x64.zip`, extract it to any folder and run `CyberPDF.exe`. Settings stay beside the executable, so the folder can travel on a USB drive.
 
 ---
 

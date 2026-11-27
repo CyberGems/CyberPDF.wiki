@@ -28,16 +28,24 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 ## Search and annotate
 
 - Press `Ctrl+F` to open the floating search pill. Use `Aa` for match case and `ab` for whole word, then `Enter` or `Shift+Enter` to move between matches.
-- Select text and press `Alt+M` to highlight it in the current color. Click the highlight button to change that color; the choice is remembered.
-- Press `Ctrl+B` to bookmark the current page. Bookmarks appear in the side panel and as ribbons on thumbnails.
+- Select text and press `Alt+M` to highlight it in the current color. Click or right-click the highlight button to change that color; the choice is remembered.
+- Press `Ctrl+B` to bookmark the current page. Bookmarks appear in the side panel and as ribbons on thumbnails; double-click or right-click a bookmark to rename it inline.
 - Highlights and bookmarks live in `%LOCALAPPDATA%\CyberPDF\annotations.json` and stay with the document.
+
+---
+
+## System tray and About
+
+- Right-click the tray icon to show or hide the window, open a PDF, jump to Settings, reopen recent files, or check Help links.
+- Hovering the tray icon displays the current document name (`CyberPDF · file.pdf`).
+- Open **Settings menu -> About...** (or click the version label inside Settings) to check GitHub for updates, copy diagnostics info, or browse sibling CyberGems apps.
 
 ---
 
 ## Finish the job
 
 - Press `Ctrl+P` to print, `Ctrl+D` for document properties and `Ctrl+T` to open another Start tab.
-- Change theme or language in Settings. Both apply immediately.
+- Change theme or language in Settings, or set CyberPDF as your default PDF reader. Theme and language apply immediately.
 - The last page, zoom and rotation come back when you reopen the document.
 
 See [Keyboard Shortcuts](Keyboard-Shortcuts) for the full list.

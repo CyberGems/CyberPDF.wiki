@@ -24,6 +24,7 @@ Aquí puedes aprender sobre las funciones y el uso detallado de CyberPDF.
 | **Búsqueda** | Buscador flotante con mayúsculas y palabra completa |
 | **Navegación** | Miniaturas, índice, salto de página y barra de estado interactiva |
 | **Impresión** | Diálogo nativo de impresión y propiedades del documento |
+| **Bandeja y Acerca de** | Menú rápido en bandeja, búsqueda de actualizaciones y enlaces de la suite |
 | **Bilingüe** | Cambio de español e inglés en vivo y tres temas |
 
 ---

@@ -28,16 +28,24 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 ## Buscar y anotar
 
 - Pulsa `Ctrl+F` para abrir el buscador flotante. Usa `Aa` para mayúsculas y `ab` para palabra completa, y `Enter` o `Shift+Enter` para pasar de una coincidencia a otra.
-- Selecciona texto y pulsa `Alt+M` para resaltarlo con el color activo. Haz clic en el botón de resaltar para cambiar ese color; se recordará.
-- Pulsa `Ctrl+B` para marcar la página actual. Los marcadores aparecen en el panel lateral y como cintas en las miniaturas.
+- Selecciona texto y pulsa `Alt+M` para resaltarlo con el color activo. Haz clic o clic derecho en el botón de resaltar para cambiar ese color; se recordará.
+- Pulsa `Ctrl+B` para marcar la página actual. Los marcadores aparecen en el panel lateral y como cintas en las miniaturas; haz doble clic o clic derecho sobre un marcador para renombrarlo en línea.
 - Los resaltados y marcadores viven en `%LOCALAPPDATA%\CyberPDF\annotations.json` y acompañan al documento.
+
+---
+
+## Bandeja del sistema y Acerca de
+
+- Haz clic derecho en el icono de la bandeja para mostrar u ocultar la ventana, abrir un PDF, ir a Configuración, reabrir archivos recientes o acceder a la ayuda.
+- Al pasar el puntero sobre el icono de la bandeja verás el nombre del documento activo (`CyberPDF · archivo.pdf`).
+- Abre **Menú de Ajustes -> Acerca de...** (o haz clic en la etiqueta de versión dentro de Ajustes) para buscar actualizaciones en GitHub, copiar información de diagnóstico o explorar otras apps de CyberGems.
 
 ---
 
 ## Terminar el trabajo
 
 - Pulsa `Ctrl+P` para imprimir, `Ctrl+D` para propiedades y `Ctrl+T` para abrir otra pestaña de inicio.
-- Cambia el tema o el idioma desde Ajustes. Ambos se aplican al instante.
+- Cambia el tema o el idioma desde Ajustes, o establece CyberPDF como lector de PDF predeterminado. Tema e idioma se aplican al instante.
 - La última página, el zoom y la rotación vuelven al reabrir el documento.
 
 Consulta [Atajos de teclado](Keyboard-Shortcuts-es) para ver la lista completa.
