@@ -2,6 +2,8 @@
 
 # Atajos de teclado
 
+**Los atajos usan un modificador.** Todas las teclas de esta página funcionan con la ventana del documento en primer plano, así que un solo modificador basta. Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, y CyberPDF no tiene ninguno.
+
 | Teclas | Acción |
 |---|---|
 | `Ctrl+O` | Abrir un documento |

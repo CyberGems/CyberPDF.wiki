@@ -2,6 +2,8 @@
 
 # Keyboard Shortcuts
 
+**Shortcuts use one modifier.** Every key here works while the document window has focus, so a single modifier is enough. Two-modifier combinations are reserved for hotkeys that work from any app, and CyberPDF has none.
+
 | Keys | Action |
 |---|---|
 | `Ctrl+O` | Open a document |
