@@ -11,11 +11,13 @@
 | `Alt+R` | Rotate counterclockwise |
 | `Alt+W` | Fit width |
 | `Alt+P` | Fit whole page |
-| `Alt+H` | Toggle hand / select tool |
+| `Alt+H` | Hand tool (pan, default) |
+| `Alt+S` | Select text tool |
 | `Alt+N` | Toggle dark page mode |
 | `Alt+T` | Change theme |
 | `Ctrl+F` | Search in the document |
 | `Ctrl+G` | Go to page |
+| `Ctrl+S` | Save a copy (`Save as...`) |
 | `Ctrl+P` | Print |
 | `Ctrl+D` | Document properties |
 | `F4` | Thumbnails and bookmarks |

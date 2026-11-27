@@ -11,11 +11,13 @@
 | `Alt+R` | Girar en sentido antihorario |
 | `Alt+W` | Ajustar al ancho |
 | `Alt+P` | Ajustar página completa |
-| `Alt+H` | Alternar herramienta mano / selección |
+| `Alt+H` | Herramienta mano (desplazar, predeterminada) |
+| `Alt+S` | Herramienta de selección de texto |
 | `Alt+N` | Alternar modo nocturno de página |
 | `Alt+T` | Cambiar tema |
 | `Ctrl+F` | Buscar en el documento |
 | `Ctrl+G` | Ir a página |
+| `Ctrl+S` | Guardar una copia (`Guardar como...`) |
 | `Ctrl+P` | Imprimir |
 | `Ctrl+D` | Propiedades del documento |
 | `F4` | Miniaturas y marcadores |

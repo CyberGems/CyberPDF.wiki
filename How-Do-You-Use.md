@@ -19,7 +19,7 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 
 1. Choose **Continuous**, **Single Page** or **Two Pages** from the toolbar.
 2. Scroll with the wheel, `Shift+Wheel` for horizontal movement, or the middle mouse button.
-3. Press `Alt+H` for the hand tool when you want to pan by dragging.
+3. The **Hand tool** (`Alt+H`) is active by default so you can pan by dragging; switch to the **Select text** tool (`Alt+S`) next to it whenever you want to select words, lines or paragraphs.
 4. Use the side panel with `F4` for thumbnails, bookmarks and the document outline.
 5. Click the page counter in the status bar, or press `Ctrl+G`, to jump to a page.
 
@@ -45,7 +45,7 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 
 ## Finish the job
 
-- Press `Ctrl+P` to print, `Ctrl+D` for document properties and `Ctrl+T` to open another Start tab.
+- Press `Ctrl+S` (or use **Save as...**) to save a copy of the active PDF, `Ctrl+P` to print, `Ctrl+D` for document properties and `Ctrl+T` to open another Start tab.
 - Change theme or language in Settings, or set CyberPDF as your default PDF reader. Theme and language apply immediately.
 - The last page, zoom and rotation come back when you reopen the document.
 

@@ -19,7 +19,7 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 
 1. Elige **Continuo**, **Página única** o **Dos páginas** desde la barra de herramientas.
 2. Desplázate con la rueda, `Shift+Rueda` en horizontal o el botón central del ratón.
-3. Pulsa `Alt+H` para la herramienta mano y arrastra la página.
+3. La herramienta **Mano** (`Alt+H`) viene activa por defecto para arrastrar la página; cambia al botón **Selección de texto** (`Alt+S`) que está al lado cuando quieras seleccionar palabras, líneas o párrafos.
 4. Usa el panel lateral con `F4` para miniaturas, marcadores e índice.
 5. Haz clic en el contador de la barra de estado o pulsa `Ctrl+G` para ir a una página.
 
@@ -45,7 +45,7 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 
 ## Terminar el trabajo
 
-- Pulsa `Ctrl+P` para imprimir, `Ctrl+D` para propiedades y `Ctrl+T` para abrir otra pestaña de inicio.
+- Pulsa `Ctrl+S` (o usa **Guardar como...**) para guardar una copia del PDF activo, `Ctrl+P` para imprimir, `Ctrl+D` para propiedades y `Ctrl+T` para abrir otra pestaña de inicio.
 - Cambia el tema o el idioma desde Ajustes, o establece CyberPDF como lector de PDF predeterminado. Tema e idioma se aplican al instante.
 - La última página, el zoom y la rotación vuelven al reabrir el documento.
 
