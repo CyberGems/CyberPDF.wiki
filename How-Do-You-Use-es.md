@@ -19,7 +19,7 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 
 1. Elige **Continuo**, **Página única** o **Dos páginas** desde la barra de herramientas.
 2. Desplázate con la rueda, `Shift+Rueda` en horizontal o el botón central del ratón.
-3. La herramienta **Mano** (`Alt+H`) viene activa por defecto para arrastrar la página; cambia al botón **Selección de texto** (`Alt+S`) que está al lado cuando quieras seleccionar palabras, líneas o párrafos.
+3. La herramienta **Mano** (`Alt+H`) viene activa por defecto para arrastrar la página; cambia al botón **Selección de texto** (`Alt+S`) que está al lado cuando quieras seleccionar palabras, líneas o párrafos. Al arrastrar cerca del borde superior o inferior se desplaza automáticamente y extiende la selección entre páginas consecutivas, y `Alt+M` resalta todo el rango.
 4. Usa el panel lateral con `F4` para miniaturas, marcadores e índice.
 5. Haz clic en el contador de la barra de estado o pulsa `Ctrl+G` para ir a una página.
 

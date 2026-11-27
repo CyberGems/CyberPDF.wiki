@@ -19,7 +19,7 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 
 1. Choose **Continuous**, **Single Page** or **Two Pages** from the toolbar.
 2. Scroll with the wheel, `Shift+Wheel` for horizontal movement, or the middle mouse button.
-3. The **Hand tool** (`Alt+H`) is active by default so you can pan by dragging; switch to the **Select text** tool (`Alt+S`) next to it whenever you want to select words, lines or paragraphs.
+3. The **Hand tool** (`Alt+H`) is active by default so you can pan by dragging; switch to the **Select text** tool (`Alt+S`) next to it whenever you want to select words, lines or paragraphs. Dragging near the top or bottom edge automatically scrolls and extends selections across consecutive pages, and `Alt+M` highlights every page in the range.
 4. Use the side panel with `F4` for thumbnails, bookmarks and the document outline.
 5. Click the page counter in the status bar, or press `Ctrl+G`, to jump to a page.
 
