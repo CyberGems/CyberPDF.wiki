@@ -24,7 +24,13 @@ Sí. Abre Ajustes y haz clic en **Establecer CyberPDF como lector predeterminado
 
 ## ¿Cómo busco actualizaciones o copio información de diagnóstico?
 
-Abre **Menú de Ajustes -> Acerca de...** (o elige **Buscar actualizaciones...** en el menú de la bandeja del sistema). El diálogo Acerca de consulta GitHub Releases, permite copiar los datos de diagnóstico en un clic y enlaza con el resto de la suite CyberGems.
+Abre **Menú de Ajustes -> Acerca de...** (o haz clic en el logo de CyberPDF a la izquierda de la barra de título, o elige **Buscar actualizaciones...** en el menú de la bandeja). El diálogo Acerca de consulta GitHub Releases, permite copiar los datos de diagnóstico en un clic y enlaza con el resto de la suite CyberGems.
+
+---
+
+## Al cerrar la ventana, ¿minimiza a la bandeja o se cierra?
+
+Al pulsar `×`, CyberPDF pregunta si deseas minimizar a la bandeja del sistema o salir por completo, con una casilla para recordar tu elección. Desde la bandeja siempre puedes elegir **Salir** para cerrar la aplicación o ajustar la preferencia en **Ajustes -> Al cerrar la ventana**.
 
 ---
 

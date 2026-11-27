@@ -24,7 +24,13 @@ Yes. Open Settings and click **Set CyberPDF as default PDF reader**; if Windows 
 
 ## How do I check for updates or inspect diagnostics?
 
-Open **Settings menu -> About...** (or click **Check for Update...** in the system tray menu). The About dialog checks GitHub Releases, lets you copy system diagnostics in one click, and links to the rest of the CyberGems suite.
+Open **Settings menu -> About...** (or click the CyberPDF logo on the left of the title bar, or **Check for Update...** in the tray menu). The About dialog checks GitHub Releases, lets you copy system diagnostics in one click, and links to the rest of the CyberGems suite.
+
+---
+
+## Does closing the window minimize to tray or quit?
+
+The first time you close the window, CyberPDF asks whether to minimize to the system tray or quit completely, and lets you remember that choice. Right-click the tray icon and choose **Exit** at any time to close completely, or change the default under **Settings -> When closing the window**.
 
 ---
 

@@ -37,6 +37,7 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 ## System tray and About
 
 - Right-click the tray icon to show or hide the window, open a PDF, jump to Settings, reopen recent files, or check Help links.
+- Closing the window with `×` offers a choice to minimize to tray (`Enter`) or quit (`Space`), and can remember your preference. Change this anytime in Settings.
 - Hovering the tray icon displays the current document name (`CyberPDF · file.pdf`).
 - Open **Settings menu -> About...** (or click the version label inside Settings) to check GitHub for updates, copy diagnostics info, or browse sibling CyberGems apps.
 

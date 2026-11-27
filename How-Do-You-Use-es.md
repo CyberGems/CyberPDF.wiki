@@ -37,6 +37,7 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 ## Bandeja del sistema y Acerca de
 
 - Haz clic derecho en el icono de la bandeja para mostrar u ocultar la ventana, abrir un PDF, ir a Configuración, reabrir archivos recientes o acceder a la ayuda.
+- Al cerrar la ventana con `×` puedes elegir entre minimizar a la bandeja (`Enter`) o salir (`Espacio`), con opción para recordar tu elección. Puedes cambiarlo cuando quieras en Ajustes.
 - Al pasar el puntero sobre el icono de la bandeja verás el nombre del documento activo (`CyberPDF · archivo.pdf`).
 - Abre **Menú de Ajustes -> Acerca de...** (o haz clic en la etiqueta de versión dentro de Ajustes) para buscar actualizaciones en GitHub, copiar información de diagnóstico o explorar otras apps de CyberGems.
 
