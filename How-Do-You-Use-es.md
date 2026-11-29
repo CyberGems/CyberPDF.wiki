@@ -48,5 +48,6 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 - Pulsa `Ctrl+S` (o usa **Guardar como...**) para guardar una copia del PDF activo, `Ctrl+P` para imprimir, `Ctrl+D` para propiedades y `Ctrl+T` para abrir otra pestaña de inicio.
 - Cambia el tema o el idioma desde Ajustes, o establece CyberPDF como lector de PDF predeterminado. Tema e idioma se aplican al instante.
 - La última página, el zoom y la rotación vuelven al reabrir el documento.
+- Con la restauración de sesión activada (por defecto), la app vuelve a abrirse con el mismo tamaño de ventana y las mismas pestañas. Desactívala en Ajustes para empezar siempre en la pestaña de inicio.
 
 Consulta [Atajos de teclado](Keyboard-Shortcuts-es) para ver la lista completa.

@@ -48,5 +48,6 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 - Press `Ctrl+S` (or use **Save as...**) to save a copy of the active PDF, `Ctrl+P` to print, `Ctrl+D` for document properties and `Ctrl+T` to open another Start tab.
 - Change theme or language in Settings, or set CyberPDF as your default PDF reader. Theme and language apply immediately.
 - The last page, zoom and rotation come back when you reopen the document.
+- With session restore on (default), the app relaunches with the same window size and open tabs. Turn it off in Settings to always start on the Start tab.
 
 See [Keyboard Shortcuts](Keyboard-Shortcuts) for the full list.
