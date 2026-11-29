@@ -14,7 +14,7 @@
 
 ## Portable build
 
-Download `CyberPDF-{version}-Portable-win-x64.zip`, extract it to any folder and run `CyberPDF.exe`. The app is fully self-contained; settings and highlights are stored per user in `%LOCALAPPDATA%\CyberPDF`.
+Download `CyberPDF-{version}-Portable-win-x64.zip`, extract it to any folder and run `CyberPDF.exe`. The publish ships an empty `portable.marker` file: settings, highlights and logs are stored beside the executable, so the folder travels on a USB drive. Delete that file (or use the installer) for a per-user install, where data lives in `%LOCALAPPDATA%\CyberPDF`.
 
 ---
 
