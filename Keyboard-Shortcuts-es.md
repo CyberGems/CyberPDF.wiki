@@ -28,11 +28,14 @@
 | `Shift+F3` | Coincidencia anterior |
 | `Ctrl+C` | Copiar la selección |
 | `Ctrl+A` | Seleccionar la página actual |
-| `Alt+M` | Resaltar la selección |
+| `Alt+L` | Resaltar la selección |
 | `Ctrl+B` | Alternar marcador en la página actual |
 | `Ctrl+T` | Abrir una nueva pestaña de inicio |
 | `Ctrl+Tab` | Siguiente pestaña abierta |
 | `Ctrl+W` | Cerrar pestaña activa o ventana |
 | `F11` | Maximizar / restaurar |
+| `Alt+M` | Abrir el menú Más |
+| `Ctrl+,` | Abrir Ajustes |
+| `F1` | Acerca de CyberPDF |
 | `Av Pág / Re Pág` | Desplazar una pantalla o cambiar de página |
 | `Inicio / Fin` | Principio / final del documento |

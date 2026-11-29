@@ -28,11 +28,14 @@
 | `Shift+F3` | Previous match |
 | `Ctrl+C` | Copy the selection |
 | `Ctrl+A` | Select the current page |
-| `Alt+M` | Highlight the selection |
+| `Alt+L` | Highlight the selection |
 | `Ctrl+B` | Toggle bookmark on current page |
 | `Ctrl+T` | Open a new start tab |
 | `Ctrl+Tab` | Next open tab |
 | `Ctrl+W` | Close active tab or window |
 | `F11` | Maximize / restore |
+| `Alt+M` | Open the More menu |
+| `Ctrl+,` | Open Settings |
+| `F1` | About CyberPDF |
 | `Page Up / Page Down` | Scroll a screen or step page |
 | `Home / End` | Start / end of document |
