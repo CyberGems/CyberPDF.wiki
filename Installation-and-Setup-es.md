@@ -14,7 +14,7 @@
 
 ## Versión portátil
 
-Descarga `CyberPDF-{version}-Portable-win-x64.zip`, descomprímela en cualquier carpeta y ejecuta `CyberPDF.exe`. Los ajustes se quedan junto al ejecutable, así que la carpeta puede viajar en un USB.
+Descarga `CyberPDF-{version}-Portable-win-x64.zip`, descomprímela en cualquier carpeta y ejecuta `CyberPDF.exe`. La app es totalmente autocontenida; los ajustes y resaltados se guardan por usuario en `%LOCALAPPDATA%\CyberPDF`.
 
 ---
 
