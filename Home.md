@@ -6,7 +6,7 @@
 
 <h1 align="center">Welcome to the CyberPDF Wiki!</h1>
 
-**CyberPDF** is a fast, lightweight PDF reader for Windows built on Chromium's PDFium. It opens several PDFs in tabs, renders pages in horizontal bands, and keeps highlights, bookmarks, page position, zoom and rotation per document. It ships in three themes with live English and Spanish.
+**CyberPDF** is a fast, lightweight PDF reader for Windows built on Chromium's PDFium. It opens several PDFs in tabs, renders pages in horizontal bands, and keeps highlights, bookmarks, page position, zoom and rotation per document. It ships in three themes with live switching between six languages.
 
 Here you can learn about the functions and detailed usage of CyberPDF.
 
@@ -25,7 +25,7 @@ Here you can learn about the functions and detailed usage of CyberPDF.
 | **Navigation** | Thumbnails, document outline, page jump and interactive status bar |
 | **Printing** | Native print dialog and document properties |
 | **Tray & About** | System tray quick menu, update check, and CyberGems suite links |
-| **Bilingual** | Live English and Spanish switching, three themes |
+| **Languages** | Live switching between six languages, three themes |
 
 ---
 

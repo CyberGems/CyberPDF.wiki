@@ -27,6 +27,6 @@ Windows puede avisar la primera vez que ejecutes el instalador porque la app no 
 ## Ajustes iniciales
 
 - Elige el tema Predeterminado, Gris o Claro.
-- Cambia entre español e inglés desde Ajustes.
+- Cambia entre inglés, español, alemán, francés, italiano y portugués de Brasil desde Ajustes.
 - Configura CyberPDF como lector de PDF predeterminado desde Ajustes o el instalador.
 - Abre un PDF con `Ctrl+O`, arrástralo a la ventana o pasa una ruta por línea de comandos.

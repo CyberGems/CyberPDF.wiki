@@ -27,6 +27,6 @@ Windows may warn the first time you run the installer because the app is not cod
 ## First-run settings
 
 - Choose Default, Gray or Light theme.
-- Switch between English and Spanish in Settings.
+- Switch between English, Spanish, German, French, Italian and Portuguese (Brazil) in Settings.
 - Set CyberPDF as the default PDF reader from Settings or the installer.
 - Open a PDF with `Ctrl+O`, drag it into the window, or pass a path on the command line.
