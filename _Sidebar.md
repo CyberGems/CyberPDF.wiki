@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberPDF?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Configuración**
 - [Instalación y configuración](Installation-and-Setup-es)
@@ -20,6 +21,7 @@
 
 **Getting Started**
 - [How Do You Use CyberPDF?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Configuration**
 - [Installation & Setup](Installation-and-Setup)
