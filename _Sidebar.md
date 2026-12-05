@@ -1,32 +1,32 @@
-## CyberPDF Wiki
+# CyberPDF Wiki
 
 <details>
 <summary>Español — índice</summary>
 
-### [Inicio](Home-es)
+## [Inicio](Home-es)
 
-**Primeros pasos**
+# Primeros pasos
 - [¿Cómo se usa CyberPDF?](How-Do-You-Use-es)
 - [Idiomas y localización](Languages-and-Localization-es)
 
-**Configuración**
+# Configuración
 - [Instalación y configuración](Installation-and-Setup-es)
 
-**Referencia**
+# Referencia
 - [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
-### [Home](Home)
+## [Home](Home)
 
-**Getting Started**
+# Getting Started
 - [How Do You Use CyberPDF?](How-Do-You-Use)
 - [Languages and localization](Languages-and-Localization)
 
-**Configuration**
+# Configuration
 - [Installation & Setup](Installation-and-Setup)
 
-**Reference**
+# Reference
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [FAQ](FAQ)
 
