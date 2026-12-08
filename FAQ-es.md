@@ -16,6 +16,12 @@ En `%LOCALAPPDATA%\CyberPDF\annotations.json`, por documento. Son archivos local
 
 ---
 
+## ¿CyberPDF se conecta a internet?
+
+Una vez, y solo si la comprobación automática de actualizaciones está activada: tres segundos después del arranque pregunta a GitHub por la última versión. La petición no lleva contenido de documentos ni ningún identificador tuyo, solo la versión de la app en su User-Agent. Desactívala en Ajustes y no se pedirá nada al arrancar. Todo lo demás —lectura, renderizado, resaltados, marcadores— ocurre en tu equipo. La [política de privacidad](https://github.com/CyberGems/CyberPDF/blob/main/PRIVACY.es.md) enumera cada archivo que escribe la app y la única petición que puede hacer.
+
+---
+
 ## ¿Puedo usar CyberPDF como lector de PDF predeterminado?
 
 Sí. Abre Ajustes y haz clic en **Establecer CyberPDF como lector predeterminado**; si Windows tiene fijado otro lector para `.pdf`, se abrirá Aplicaciones predeterminadas para confirmarlo en un clic. El instalador también mantiene marcada esta opción por defecto.

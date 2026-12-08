@@ -19,7 +19,7 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 
 1. Elige **Continuo**, **Página única** o **Dos páginas** desde la barra de herramientas.
 2. Desplázate con la rueda, `Shift+Rueda` en horizontal o el botón central del ratón.
-3. La herramienta **Mano** (`Alt+H`) viene activa por defecto para arrastrar la página; cambia al botón **Selección de texto** (`Alt+S`) que está al lado cuando quieras seleccionar palabras, líneas o párrafos. Al arrastrar cerca del borde superior o inferior se desplaza automáticamente y extiende la selección entre páginas consecutivas, y `Alt+M` resalta todo el rango.
+3. La herramienta **Mano** (`Alt+H`) viene activa por defecto para arrastrar la página; cambia al botón **Selección de texto** (`Alt+S`) que está al lado cuando quieras seleccionar palabras, líneas o párrafos. Al arrastrar cerca del borde superior o inferior se desplaza automáticamente y extiende la selección entre páginas consecutivas, y `Alt+L` resalta todo el rango.
 4. Usa el panel lateral con `F4` para miniaturas, marcadores e índice.
 5. Haz clic en el contador de la barra de estado o pulsa `Ctrl+G` para ir a una página.
 
@@ -28,7 +28,7 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 ## Buscar y anotar
 
 - Pulsa `Ctrl+F` para abrir el buscador flotante. Usa `Aa` para mayúsculas y `ab` para palabra completa, y `Enter` o `Shift+Enter` para pasar de una coincidencia a otra.
-- Selecciona texto y pulsa `Alt+M` para resaltarlo con el color activo. Haz clic o clic derecho en el botón de resaltar para cambiar ese color; se recordará.
+- Selecciona texto y pulsa `Alt+L` para resaltarlo con el color activo. Haz clic o clic derecho en el botón de resaltar para cambiar ese color; se recordará.
 - Pulsa `Ctrl+B` para marcar la página actual. Los marcadores aparecen en el panel lateral y como cintas en las miniaturas; haz doble clic o clic derecho sobre un marcador para renombrarlo en línea.
 - Los resaltados y marcadores viven en `%LOCALAPPDATA%\CyberPDF\annotations.json` y acompañan al documento.
 

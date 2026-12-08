@@ -2,7 +2,7 @@
 
 # Keyboard Shortcuts
 
-**Shortcuts use one modifier.** Every key here works while the document window has focus, so a single modifier is enough. Two-modifier combinations are reserved for hotkeys that work from any app, and CyberPDF has none.
+**Shortcuts use one modifier.** Every key here works while the document window has focus, so a single modifier is enough. Two-modifier combinations are reserved for hotkeys that work from any app; CyberPDF registers none. The only two-modifier key it uses is `Ctrl+Shift+T`, which reopens a closed tab and only works in the focused window.
 
 | Keys | Action |
 |---|---|
@@ -31,6 +31,7 @@
 | `Alt+L` | Highlight the selection |
 | `Ctrl+B` | Toggle bookmark on current page |
 | `Ctrl+T` | Open a new start tab |
+| `Ctrl+Shift+T` | Reopen the last closed tab |
 | `Ctrl+Tab` | Next open tab |
 | `Ctrl+W` | Close active tab or window |
 | `F11` | Maximize / restore |

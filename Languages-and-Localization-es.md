@@ -24,7 +24,7 @@ El idioma elegido se guarda en la configuración de la app y sigue activo despu�
 - Entradas del menú de bandeja y textos del instalador cuando ofrece selector de idioma.
 - Etiquetas de atajos y textos de ayuda que forman parte de la interfaz.
 
-El contenido del usuario no se traduce. Los títulos de artículos, notas, nombres de archivo y elementos del portapapeles conservan el idioma en que se crearon.
+El contenido del usuario no se traduce. Los nombres de archivo, los resaltados y los marcadores personales conservan el texto que les diste.
 
 ---
 

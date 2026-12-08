@@ -24,7 +24,7 @@ The chosen language is stored in the app settings and stays active after the app
 - Tray menu entries and installer text when the installer offers a language selector.
 - Shortcut labels and help text that are part of the interface.
 
-User content is not translated. Article titles, notes, file names and clipboard items keep the language they were created in.
+User content is not translated. File names, highlights and personal bookmarks keep the text you gave them.
 
 ---
 

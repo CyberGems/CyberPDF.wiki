@@ -2,7 +2,7 @@
 
 # Atajos de teclado
 
-**Los atajos usan un modificador.** Todas las teclas de esta página funcionan con la ventana del documento en primer plano, así que un solo modificador basta. Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación, y CyberPDF no tiene ninguno.
+**Los atajos usan un modificador.** Todas las teclas de esta página funcionan con la ventana del documento en primer plano, así que un solo modificador basta. Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación; CyberPDF no registra ninguno. La única tecla de dos modificadores que usa es `Ctrl+Shift+T`, que reabre una pestaña cerrada y solo actúa en la ventana activa.
 
 | Teclas | Acción |
 |---|---|
@@ -31,6 +31,7 @@
 | `Alt+L` | Resaltar la selección |
 | `Ctrl+B` | Alternar marcador en la página actual |
 | `Ctrl+T` | Abrir una nueva pestaña de inicio |
+| `Ctrl+Shift+T` | Reabrir la última pestaña cerrada |
 | `Ctrl+Tab` | Siguiente pestaña abierta |
 | `Ctrl+W` | Cerrar pestaña activa o ventana |
 | `F11` | Maximizar / restaurar |

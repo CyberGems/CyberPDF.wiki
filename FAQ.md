@@ -16,6 +16,12 @@ In `%LOCALAPPDATA%\CyberPDF\annotations.json`, per document. They are local file
 
 ---
 
+## Does CyberPDF connect to the internet?
+
+Once, if the automatic update check is on: three seconds after startup it asks GitHub for the latest release. The request carries no document content and no identifier of yours, only the app version in its User-Agent. Turn it off in Settings and nothing is requested at startup. Everything else — reading, rendering, highlights, bookmarks — happens on your machine. The [privacy policy](https://github.com/CyberGems/CyberPDF/blob/main/PRIVACY.md) lists every file the app writes and the one request it can make.
+
+---
+
 ## Can CyberPDF be my default PDF reader?
 
 Yes. Open Settings and click **Set CyberPDF as default PDF reader**; if Windows currently locks `.pdf` to another app, Windows Default Apps opens so you can confirm in one click. The installer also keeps `.pdf` association checked by default.
