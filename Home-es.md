@@ -21,7 +21,7 @@ Aquí puedes aprender sobre las funciones y el uso detallado de CyberPDF.
 | **Pestañas** | Varios documentos en una ventana, con pestaña de inicio para archivos recientes |
 | **Modos de lectura** | Continuo, página única y dos páginas, más filtro nocturno de página |
 | **Anotaciones** | Resaltados en cuatro colores y marcadores personales, guardados localmente |
-| **Búsqueda** | Buscador flotante con mayúsculas y palabra completa |
+| **Búsqueda** | Buscador flotante en el documento con mayúsculas y palabra completa; buscador dentro de Ajustes con resultados agrupados |
 | **Navegación** | Miniaturas, índice, salto de página y barra de estado interactiva |
 | **Impresión** | Diálogo nativo de impresión y propiedades del documento |
 | **Bandeja y Acerca de** | Menú rápido en bandeja, búsqueda de actualizaciones y enlaces de la suite |

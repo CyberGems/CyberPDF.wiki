@@ -43,6 +43,16 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 
 ---
 
+## Buscar en Ajustes
+
+- Abre Ajustes con `Ctrl+,`; el buscador de la cabecera recibe el foco al abrir el diálogo, y `Ctrl+F` vuelve a él desde cualquier punto de Ajustes.
+- Escribe parte del nombre de un ajuste, su descripción, sección u opción. Se ignoran acentos y mayúsculas, y cada palabra debe coincidir con el mismo ajuste.
+- Los resultados se agrupan por sección. Usa `Flecha arriba` / `Flecha abajo` y `Enter`, o haz clic en un resultado, para ir a esa sección y enfocar el control real.
+- `Esc` limpia una búsqueda con texto y mantiene Ajustes abierto; pulsa `Esc` otra vez con el campo vacío para cerrar Ajustes.
+- El botón de limpiar dentro del campo también restaura la vista completa y la sección que estaba activa antes de buscar.
+
+---
+
 ## Terminar el trabajo
 
 - Pulsa `Ctrl+S` (o usa **Guardar como...**) para guardar una copia del PDF activo, `Ctrl+P` para imprimir, `Ctrl+D` para propiedades y `Ctrl+T` para abrir otra pestaña de inicio.

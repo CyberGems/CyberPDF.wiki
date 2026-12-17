@@ -37,6 +37,9 @@
 | `F11` | Maximize / restore |
 | `Alt+M` | Open the More menu |
 | `Ctrl+,` | Open Settings |
+| `Ctrl+F` (in Settings) | Search settings |
+| `Arrow Up / Arrow Down / Enter` (in Settings results) | Move through results and open the selected setting |
+| `Esc` (in Settings) | Clear the search query, then close Settings |
 | `F1` | About CyberPDF |
 | `Page Up / Page Down` | Scroll a screen or step page |
 | `Home / End` | Start / end of document |

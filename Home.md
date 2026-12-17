@@ -21,7 +21,7 @@ Here you can learn about the functions and detailed usage of CyberPDF.
 | **Tabs** | Several documents in one window, with a Start tab for recent files |
 | **Reading layouts** | Continuous, Single Page and Two Pages, plus a dark page filter |
 | **Annotations** | Text highlights in four colors and personal page bookmarks, stored locally |
-| **Search** | Floating search pill with match case and whole word options |
+| **Search** | Floating document search pill with match case and whole word options; search field inside Settings with grouped results |
 | **Navigation** | Thumbnails, document outline, page jump and interactive status bar |
 | **Printing** | Native print dialog and document properties |
 | **Tray & About** | System tray quick menu, update check, and CyberGems suite links |

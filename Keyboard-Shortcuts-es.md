@@ -37,6 +37,9 @@
 | `F11` | Maximizar / restaurar |
 | `Alt+M` | Abrir el menú Más |
 | `Ctrl+,` | Abrir Ajustes |
+| `Ctrl+F` (en Ajustes) | Buscar ajustes |
+| `Flecha arriba / Flecha abajo / Enter` (en resultados de Ajustes) | Moverse por los resultados y abrir el ajuste seleccionado |
+| `Esc` (en Ajustes) | Limpiar la búsqueda y luego cerrar Ajustes |
 | `F1` | Acerca de CyberPDF |
 | `Av Pág / Re Pág` | Desplazar una pantalla o cambiar de página |
 | `Inicio / Fin` | Principio / final del documento |

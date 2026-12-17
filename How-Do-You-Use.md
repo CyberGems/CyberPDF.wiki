@@ -43,6 +43,16 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 
 ---
 
+## Search settings
+
+- Open Settings with `Ctrl+,`; the search field in the header takes focus when the dialog opens, and `Ctrl+F` returns to it from anywhere in Settings.
+- Type part of a setting name, description, section or option label. Accents and case are ignored, and every word must match the same setting.
+- Results are grouped by section. Use `Arrow Up` / `Arrow Down` and `Enter`, or click a result, to jump to that section and focus the real control.
+- `Esc` clears a non-empty query and keeps Settings open; press `Esc` again with an empty field to close Settings.
+- The clear button inside the field also restores the full view and the section that was active before searching.
+
+---
+
 ## Finish the job
 
 - Press `Ctrl+S` (or use **Save as...**) to save a copy of the active PDF, `Ctrl+P` to print, `Ctrl+D` for document properties and `Ctrl+T` to open another Start tab.

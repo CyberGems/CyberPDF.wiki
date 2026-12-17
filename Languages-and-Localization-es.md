@@ -23,6 +23,7 @@ El idioma elegido se guarda en la configuración de la app y sigue activo despu�
 - Menús, botones, diálogos, avisos y mensajes de estado.
 - Entradas del menú de bandeja y textos del instalador cuando ofrece selector de idioma.
 - Etiquetas de atajos y textos de ayuda que forman parte de la interfaz.
+- El buscador de Ajustes, su contador de resultados y su estado vacío siguen el idioma activo de la interfaz, y las búsquedas coinciden con el texto traducido.
 
 El contenido del usuario no se traduce. Los nombres de archivo, los resaltados y los marcadores personales conservan el texto que les diste.
 
