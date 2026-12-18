@@ -2,6 +2,18 @@
 
 # Instalación y configuración
 
+## Requisitos del sistema
+
+| Requisito | Mínimo |
+|---|---|
+| **Sistema operativo** | Windows 10 de 64 bits o posterior |
+| **Arquitectura** | x64 |
+| **Procesador** | Doble núcleo a 2 GHz o equivalente |
+| **Memoria** | 2 GB |
+| **Espacio en disco** | ~150 MB |
+| **Entorno de ejecución** | Ninguno (compilación autocontenida) |
+| **Privilegios** | Usuario estándar |
+
 ---
 
 ## Instalar
