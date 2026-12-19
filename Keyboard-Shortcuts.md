@@ -4,6 +4,8 @@
 
 **Shortcuts use one modifier.** Every key here works while the document window has focus, so a single modifier is enough. Two-modifier combinations are reserved for hotkeys that work from any app; CyberPDF registers none. The only two-modifier key it uses is `Ctrl+Shift+T`, which reopens a closed tab and only works in the focused window.
 
+Press **Ctrl+/** or choose **Help > Keyboard shortcuts** in the More menu, the Settings menu, the page context menu or the tray menu's Help flyout to open the built-in reference sheet. It groups the fixed combinations and filters as you type; **Esc** clears the query first and closes the sheet on the next press.
+
 | Keys | Action |
 |---|---|
 | `Ctrl+O` | Open a document |
@@ -37,6 +39,7 @@
 | `F11` | Maximize / restore |
 | `Alt+M` | Open the More menu |
 | `Ctrl+,` | Open Settings |
+| `Ctrl+/` | Open the keyboard shortcuts sheet |
 | `Ctrl+F` (in Settings) | Search settings |
 | `Arrow Up / Arrow Down / Enter` (in Settings results) | Move through results and open the selected setting |
 | `Esc` (in Settings) | Clear the search query, then close Settings |
