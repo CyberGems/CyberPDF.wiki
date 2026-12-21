@@ -36,10 +36,14 @@ Windows may warn the first time you run the installer because the app is not cod
 
 ---
 
-## First-run settings
+## First run
 
-- Choose Default, Gray or Light theme.
-- Switch between English, Spanish, German, French, Italian and Portuguese (Brazil) in Settings.
-- Set CyberPDF as the default PDF reader from Settings or the installer.
-- Open Settings (`Ctrl+,`) and use the header search field (`Ctrl+F`) to find options by name, description, section or option label.
-- Open a PDF with `Ctrl+O`, drag it into the window, or pass a path on the command line.
+On the first launch, CyberPDF opens a three-step welcome guide:
+
+1. **Welcome**: choose one of the six interface languages, the appearance theme and accent tint
+2. **Setup**: set CyberPDF as the default PDF reader, and choose whether to restore the previous session and remember the page and zoom of each document
+3. **Ready**: quick tips for tabs and text search (`Ctrl+F`), highlights and inline notes, and the background tray
+
+Use **Skip**, the close button or `Esc` to finish early; existing profiles skip the guide automatically. Every choice can be changed later in Settings (`Ctrl+,`), whose header search field (`Ctrl+F`) finds options by name, description, section or label. To reopen the guide, use **Settings → General → Welcome guide → Show welcome guide**.
+
+After setup, open a PDF with `Ctrl+O`, drag it into the window or pass a path on the command line.
