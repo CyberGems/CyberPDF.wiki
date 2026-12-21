@@ -42,7 +42,7 @@ En el primer inicio, CyberPDF abre una guía de bienvenida de tres pasos:
 
 1. **Bienvenida**: elige uno de los seis idiomas de la interfaz, el tema de apariencia y el tinte de acento
 2. **Ajustes**: establece CyberPDF como lector de PDF predeterminado y elige si quieres restaurar la sesión anterior y recordar la página y el zoom de cada documento
-3. **Listo**: consejos rápidos sobre pestañas y búsqueda de texto (`Ctrl+F`), resaltados y notas en línea, y la bandeja en segundo plano
+3. **Listo**: consejos rápidos sobre pestañas y búsqueda de texto (`Ctrl+F`), resaltados y marcadores, y la bandeja en segundo plano
 
 Usa **Omitir**, el botón de cerrar o `Esc` para terminar antes; los perfiles existentes omiten la guía automáticamente. Todas las opciones se pueden cambiar más adelante en Ajustes (`Ctrl+,`), cuyo buscador de cabecera (`Ctrl+F`) encuentra opciones por nombre, descripción, sección o etiqueta. Para volver a abrir la guía, usa **Ajustes → General → Guía de bienvenida → Mostrar guía de bienvenida**.
 

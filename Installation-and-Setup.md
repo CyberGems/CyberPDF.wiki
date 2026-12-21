@@ -42,7 +42,7 @@ On the first launch, CyberPDF opens a three-step welcome guide:
 
 1. **Welcome**: choose one of the six interface languages, the appearance theme and accent tint
 2. **Setup**: set CyberPDF as the default PDF reader, and choose whether to restore the previous session and remember the page and zoom of each document
-3. **Ready**: quick tips for tabs and text search (`Ctrl+F`), highlights and inline notes, and the background tray
+3. **Ready**: quick tips for tabs and text search (`Ctrl+F`), highlights and bookmarks, and the background tray
 
 Use **Skip**, the close button or `Esc` to finish early; existing profiles skip the guide automatically. Every choice can be changed later in Settings (`Ctrl+,`), whose header search field (`Ctrl+F`) finds options by name, description, section or label. To reopen the guide, use **Settings → General → Welcome guide → Show welcome guide**.
 
