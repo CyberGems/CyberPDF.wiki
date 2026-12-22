@@ -25,7 +25,7 @@ Here you can learn about the functions and detailed usage of CyberPDF.
 | **Navigation** | Thumbnails, document outline, page jump and interactive status bar |
 | **Printing** | Native print dialog and document properties |
 | **Tray & About** | System tray quick menu, update check, and CyberGems suite links |
-| **Languages** | Live switching between six languages, three themes |
+| **Languages** | Live switching between six languages, three themes with miniature previews and ten accent tints |
 
 ---
 

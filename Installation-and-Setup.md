@@ -40,7 +40,7 @@ Windows may warn the first time you run the installer because the app is not cod
 
 On the first launch, CyberPDF opens a three-step welcome guide:
 
-1. **Welcome**: choose one of the six interface languages, the appearance theme and accent tint
+1. **Welcome**: choose one of the six interface languages, the theme and the accent tint (ten tints sharing one card)
 2. **Setup**: set CyberPDF as the default PDF reader, and choose whether to restore the previous session and remember the page and zoom of each document
 3. **Ready**: quick tips for tabs and text search (`Ctrl+F`), highlights and bookmarks, and the background tray
 

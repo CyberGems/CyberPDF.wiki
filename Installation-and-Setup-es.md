@@ -40,7 +40,7 @@ Windows puede avisar la primera vez que ejecutes el instalador porque la app no 
 
 En el primer inicio, CyberPDF abre una guía de bienvenida de tres pasos:
 
-1. **Bienvenida**: elige uno de los seis idiomas de la interfaz, el tema de apariencia y el tinte de acento
+1. **Bienvenida**: elige uno de los seis idiomas de la interfaz, el tema y el tinte de acento (diez tintes que comparten una tarjeta)
 2. **Ajustes**: establece CyberPDF como lector de PDF predeterminado y elige si quieres restaurar la sesión anterior y recordar la página y el zoom de cada documento
 3. **Listo**: consejos rápidos sobre pestañas y búsqueda de texto (`Ctrl+F`), resaltados y marcadores, y la bandeja en segundo plano
 
