@@ -38,12 +38,12 @@ Windows puede avisar la primera vez que ejecutes el instalador porque la app no 
 
 ## Primer arranque
 
-En el primer inicio, CyberPDF abre una guía de bienvenida de tres pasos:
+En el primer inicio, CyberPDF abre la configuración rápida de tres pasos:
 
 1. **Bienvenida**: elige uno de los seis idiomas de la interfaz, el tema y el tinte de acento (diez tintes que comparten una tarjeta)
 2. **Ajustes**: establece CyberPDF como lector de PDF predeterminado y elige si quieres restaurar la sesión anterior y recordar la página y el zoom de cada documento
 3. **Listo**: consejos rápidos sobre pestañas y búsqueda de texto (`Ctrl+F`), resaltados y marcadores, y la bandeja en segundo plano
 
-Usa **Omitir**, el botón de cerrar o `Esc` para terminar antes; los perfiles existentes omiten la guía automáticamente. Todas las opciones se pueden cambiar más adelante en Ajustes (`Ctrl+,`), cuyo buscador de cabecera (`Ctrl+F`) encuentra opciones por nombre, descripción, sección o etiqueta. Para volver a abrir la guía, usa **Ajustes → General → Guía de bienvenida → Mostrar guía de bienvenida**.
+Usa **Omitir**, el botón de cerrar o `Esc` para terminar antes; los perfiles existentes omiten la configuración rápida automáticamente. Todas las opciones se pueden cambiar más adelante en Ajustes (`Ctrl+,`), cuyo buscador de cabecera (`Ctrl+F`) encuentra opciones por nombre, descripción, sección o etiqueta. Para volver a abrirla, usa **Ajustes → General → Configuración rápida → Mostrar configuración rápida**.
 
 Después de la configuración, abre un PDF con `Ctrl+O`, arrástralo a la ventana o pasa una ruta por línea de comandos.
