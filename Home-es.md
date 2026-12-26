@@ -12,6 +12,10 @@ Aquí puedes aprender sobre las funciones y el uso detallado de CyberPDF.
 
 > ¿Es tu primera vez? Empieza con [Cómo se usa CyberPDF](How-Do-You-Use-es) para ver ejemplos sencillos.
 
+![Lector de CyberPDF con documentos en pestañas, panel de marcadores y una página PDF con resaltados](images/main-es.png)
+
+*Lectura de PDF en pestañas con panel de marcadores y texto resaltado.*
+
 ---
 
 ## Funciones principales de un vistazo

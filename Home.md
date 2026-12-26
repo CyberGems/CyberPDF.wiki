@@ -12,6 +12,10 @@ Here you can learn about the functions and detailed usage of CyberPDF.
 
 > New here? Start with [How do you use CyberPDF?](How-Do-You-Use) for simple everyday examples.
 
+![CyberPDF reader with tabbed documents, bookmarks sidebar and a highlighted PDF page](images/main-en.png)
+
+*Tabbed PDF reading with the bookmarks sidebar and highlighted text.*
+
 ---
 
 ## Key Features at a Glance
