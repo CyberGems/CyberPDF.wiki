@@ -56,6 +56,7 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 ## Finish the job
 
 - Press `Ctrl+S` (or use **Save as...**) to save a copy of the active PDF, `Ctrl+P` to print, `Ctrl+D` for document properties and `Ctrl+T` to open another Start tab.
+- Combine two or more PDFs with **Merge PDFs...** from the toolbar or the **More** menu, or right-click multiple PDFs in Explorer and choose **Merge with CyberPDF** (under **Show more options** on Windows 11) to open them as one combined document ready to save with `Ctrl+S`. Document outlines (bookmarks) and local highlights stored in `annotations.json` are not carried over into the merged PDF.
 - Change theme or language in Settings, or set CyberPDF as your default PDF reader. Theme and language apply immediately.
 - The last page, zoom and rotation come back when you reopen the document.
 - With session restore on (default), the app relaunches with the same window size and open tabs. Turn it off in Settings to always start on the Start tab.

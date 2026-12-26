@@ -55,3 +55,9 @@ Sí. Descarga el ZIP portátil desde [Versiones](https://github.com/CyberGems/Cy
 ## ¿Por qué es tan pequeño y rápido?
 
 Las páginas se generan en franjas horizontales directamente en el mapa de bits de la ventana, con un único hilo serializado para PDFium y descarte explícito de renders obsoletos. El razonamiento completo y las mediciones están en [docs/architecture.md](https://github.com/CyberGems/CyberPDF/blob/main/docs/architecture.md).
+
+---
+
+## ¿Al combinar PDF se conservan los marcadores o resaltados?
+
+No. La combinación usa `FPDF_ImportPages` de PDFium, que conserva contenido vectorial, fuentes, imágenes, tamaños y rotaciones sin añadir dependencias, pero no une el índice del documento (marcadores) ni los resaltados locales guardados en `%LOCALAPPDATA%\CyberPDF\annotations.json`.

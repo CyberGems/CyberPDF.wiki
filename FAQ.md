@@ -55,3 +55,9 @@ Yes. Download the portable ZIP from [Releases](https://github.com/CyberGems/Cybe
 ## Why is it so small and fast?
 
 Pages render in horizontal bands straight into the bitmap the window draws, with one serialized PDFium render thread and explicit discard of stale renders. The full reasoning and measurements are in [docs/architecture.md](https://github.com/CyberGems/CyberPDF/blob/main/docs/architecture.md).
+
+---
+
+## Does merging PDFs keep bookmarks or highlights?
+
+No. Merging uses PDFium's `FPDF_ImportPages`, which preserves vector content, fonts, images, page sizes and rotations accurately without extra dependencies, but does not merge document outlines (bookmarks) or local highlights stored in `%LOCALAPPDATA%\CyberPDF\annotations.json`.
