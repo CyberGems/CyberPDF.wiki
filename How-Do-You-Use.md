@@ -20,7 +20,7 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 1. Choose **Continuous**, **Single Page** or **Two Pages** from the toolbar. On narrow windows, tools that do not fit stay accessible from the overflow button (`»`) at the right edge of the toolbar.
 2. Scroll with the wheel, `Shift+Wheel` for horizontal movement, or the middle mouse button.
 3. The **Hand tool** (`Alt+H`) is active by default so you can pan by dragging; switch to the **Select text** tool (`Alt+S`) next to it whenever you want to select words, lines or paragraphs. Dragging near the top or bottom edge automatically scrolls and extends selections across consecutive pages, and `Alt+L` highlights every page in the range.
-4. Toggle the side panel with `F4`, the toolbar button, or the floating edge handle on the left of the page for thumbnails, bookmarks and the document outline.
+4. Toggle the side panel with `F4`, the toolbar button, or the floating edge handle on the left of the page for thumbnails, bookmarks and the document outline. Drag any thumbnail up or down to reorder pages (the tab shows an unsaved dot until you save with `Ctrl+S`, and `Esc` cancels an active drag).
 5. Click the page counter in the status bar, or press `Ctrl+G`, to jump to a page.
 
 ---
@@ -56,7 +56,7 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 ## Finish the job
 
 - Press `Ctrl+S` (or use **Save as...**) to save a copy of the active PDF, `Ctrl+P` to print, `Ctrl+D` for document properties and `Ctrl+T` to open another Start tab.
-- Combine two or more PDFs with **Merge PDFs...** from the toolbar or the **More** menu. Click any file's range pill to choose specific pages (for example `1-3, 5`), leave it empty for all pages, and drag rows (or use the up/down arrows) to reorder them. You can also right-click PDFs in Explorer to use the grouped **Open with CyberPDF** and **Merge with CyberPDF** actions (under **Show more options** on Windows 11); merging opens a single combined document ready to save with `Ctrl+S`. Document outlines (bookmarks) and local highlights stored in `annotations.json` are not carried over into the merged PDF.
+- Combine two or more PDFs with **Merge PDFs...** from the toolbar or the **More** menu. Click any file's range pill to choose specific pages (for example `1-3, 5`), leave it empty for all pages, and drag rows (or use the up/down arrows) to reorder them. You can also right-click PDFs in Explorer to use the grouped **Open with CyberPDF** and **Merge with CyberPDF** actions (under **Show more options** on Windows 11); merging opens a single combined document with the thumbnails side panel already open so you can inspect or reorder pages before saving with `Ctrl+S`. Closing a merged or reordered tab (or exiting the window) with unsaved changes prompts you to **Save...**, **Discard**, or **Cancel**. Document outlines (bookmarks) and local highlights stored in `annotations.json` are not carried over into the merged PDF.
 - Change theme or language in Settings, or set CyberPDF as your default PDF reader. Theme and language apply immediately.
 - The last page, zoom and rotation come back when you reopen the document.
 - With session restore on (default), the app relaunches with the same window size and open tabs. Turn it off in Settings to always start on the Start tab.
