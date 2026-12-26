@@ -17,10 +17,10 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 
 ## Read and move around
 
-1. Choose **Continuous**, **Single Page** or **Two Pages** from the toolbar.
+1. Choose **Continuous**, **Single Page** or **Two Pages** from the toolbar. On narrow windows, tools that do not fit stay accessible from the overflow button (`»`) at the right edge of the toolbar.
 2. Scroll with the wheel, `Shift+Wheel` for horizontal movement, or the middle mouse button.
 3. The **Hand tool** (`Alt+H`) is active by default so you can pan by dragging; switch to the **Select text** tool (`Alt+S`) next to it whenever you want to select words, lines or paragraphs. Dragging near the top or bottom edge automatically scrolls and extends selections across consecutive pages, and `Alt+L` highlights every page in the range.
-4. Use the side panel with `F4` for thumbnails, bookmarks and the document outline.
+4. Toggle the side panel with `F4`, the toolbar button, or the floating edge handle on the left of the page for thumbnails, bookmarks and the document outline.
 5. Click the page counter in the status bar, or press `Ctrl+G`, to jump to a page.
 
 ---
@@ -39,13 +39,13 @@ CyberPDF opens on a Start tab with your recent files. You can keep several docum
 - Right-click the tray icon to show or hide the window, open a PDF, jump to Settings, reopen recent files, or check Help links.
 - Closing the window with `×` offers a choice to minimize to tray (`Enter`) or quit (`Space`), and can remember your preference. Change this anytime in Settings.
 - Hovering the tray icon displays the current document name (`CyberPDF · file.pdf`).
-- Open **Settings menu -> About...** (or click the version label inside Settings) to check GitHub for updates, copy diagnostics info, or browse sibling CyberGems apps.
+- Open **More -> Help -> About...** (or click the version label inside Settings) to check GitHub for updates, copy diagnostics info, or browse sibling CyberGems apps.
 
 ---
 
 ## Search settings
 
-- Open Settings with `Ctrl+,`; the search field in the header takes focus when the dialog opens, and `Ctrl+F` returns to it from anywhere in Settings.
+- Open Settings with `Ctrl+,`; the search field in the sidebar takes focus when the dialog opens, and `Ctrl+F` returns to it from anywhere in Settings.
 - Type part of a setting name, description, section or option label. Accents and case are ignored, and every word must match the same setting.
 - Results are grouped by section. Use `Arrow Up` / `Arrow Down` and `Enter`, or click a result, to jump to that section and focus the real control.
 - `Esc` clears a non-empty query and keeps Settings open; press `Esc` again with an empty field to close Settings.

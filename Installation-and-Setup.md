@@ -44,6 +44,6 @@ On the first launch, CyberPDF opens the three-step quick setup:
 2. **Setup**: set CyberPDF as the default PDF reader, and choose whether to restore the previous session and remember the page and zoom of each document
 3. **Ready**: quick tips for tabs and text search (`Ctrl+F`), highlights and bookmarks, and the background tray
 
-Use **Skip**, the close button or `Esc` to finish early; existing profiles skip the quick setup automatically. Every choice can be changed later in Settings (`Ctrl+,`), whose header search field (`Ctrl+F`) finds options by name, description, section or label. To reopen it, use **Settings → General → Quick setup → Show quick setup**.
+Use **Skip**, the close button or `Esc` to finish early; existing profiles skip the quick setup automatically. Every choice can be changed later in Settings (`Ctrl+,`), whose sidebar search field (`Ctrl+F`) finds options by name, description, section or label. To reopen it, use **Settings → General → Quick setup → Show quick setup**.
 
 After setup, open a PDF with `Ctrl+O`, drag it into the window or pass a path on the command line.

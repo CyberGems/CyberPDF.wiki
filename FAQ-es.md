@@ -30,7 +30,7 @@ Sí. Abre Ajustes y haz clic en **Establecer CyberPDF como lector predeterminado
 
 ## ¿Cómo busco actualizaciones o copio información de diagnóstico?
 
-Abre **Menú de Ajustes -> Acerca de...** (o haz clic en el logo de CyberPDF a la izquierda de la barra de título, o elige **Buscar actualizaciones...** en el menú de la bandeja). El diálogo Acerca de consulta GitHub Releases, permite copiar los datos de diagnóstico en un clic y enlaza con el resto de la suite CyberGems.
+Abre **Más -> Ayuda -> Acerca de...** (o haz clic en el logo de CyberPDF a la izquierda de la barra de título, o elige **Buscar actualizaciones...** en el menú de la bandeja). El diálogo Acerca de consulta GitHub Releases, permite copiar los datos de diagnóstico en un clic y enlaza con el resto de la suite CyberGems.
 
 ---
 

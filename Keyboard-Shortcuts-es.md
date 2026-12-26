@@ -4,7 +4,7 @@
 
 **Los atajos usan un modificador.** Todas las teclas de esta página funcionan con la ventana del documento en primer plano, así que un solo modificador basta. Las combinaciones de dos modificadores quedan para los atajos que funcionan desde cualquier aplicación; CyberPDF no registra ninguno. La única tecla de dos modificadores que usa es `Ctrl+Shift+T`, que reabre una pestaña cerrada y solo actúa en la ventana activa.
 
-Pulsa **Ctrl+/** o elige **Ayuda > Atajos de teclado** en el menú Más, el menú de Ajustes, el menú contextual de la página o el desplegable Ayuda del menú de la bandeja para abrir la hoja de referencia integrada. Agrupa las combinaciones fijas y filtra al escribir; **Esc** borra primero la consulta y cierra la hoja en la siguiente pulsación.
+Pulsa **Ctrl+/** o elige **Ayuda > Atajos de teclado** en el menú Más, el menú contextual de la página o el desplegable Ayuda del menú de la bandeja para abrir la hoja de referencia integrada. Agrupa las combinaciones fijas y filtra al escribir; **Esc** borra primero la consulta y cierra la hoja en la siguiente pulsación.
 
 | Teclas | Acción |
 |---|---|

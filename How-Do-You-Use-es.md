@@ -17,10 +17,10 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 
 ## Leer y desplazarse
 
-1. Elige **Continuo**, **Página única** o **Dos páginas** desde la barra de herramientas.
+1. Elige **Continuo**, **Página única** o **Dos páginas** desde la barra de herramientas. En ventanas estrechas, las herramientas que no caben siguen accesibles desde el botón de desbordamiento (`»`) en el borde derecho de la barra.
 2. Desplázate con la rueda, `Shift+Rueda` en horizontal o el botón central del ratón.
 3. La herramienta **Mano** (`Alt+H`) viene activa por defecto para arrastrar la página; cambia al botón **Selección de texto** (`Alt+S`) que está al lado cuando quieras seleccionar palabras, líneas o párrafos. Al arrastrar cerca del borde superior o inferior se desplaza automáticamente y extiende la selección entre páginas consecutivas, y `Alt+L` resalta todo el rango.
-4. Usa el panel lateral con `F4` para miniaturas, marcadores e índice.
+4. Abre o cierra el panel lateral con `F4`, el botón de la barra de herramientas o el tirador flotante del borde izquierdo de la página para miniaturas, marcadores e índice.
 5. Haz clic en el contador de la barra de estado o pulsa `Ctrl+G` para ir a una página.
 
 ---
@@ -39,13 +39,13 @@ CyberPDF arranca en una pestaña de inicio con tus archivos recientes. Puedes te
 - Haz clic derecho en el icono de la bandeja para mostrar u ocultar la ventana, abrir un PDF, ir a Configuración, reabrir archivos recientes o acceder a la ayuda.
 - Al cerrar la ventana con `×` puedes elegir entre minimizar a la bandeja (`Enter`) o salir (`Espacio`), con opción para recordar tu elección. Puedes cambiarlo cuando quieras en Ajustes.
 - Al pasar el puntero sobre el icono de la bandeja verás el nombre del documento activo (`CyberPDF · archivo.pdf`).
-- Abre **Menú de Ajustes -> Acerca de...** (o haz clic en la etiqueta de versión dentro de Ajustes) para buscar actualizaciones en GitHub, copiar información de diagnóstico o explorar otras apps de CyberGems.
+- Abre **Más -> Ayuda -> Acerca de...** (o haz clic en la etiqueta de versión dentro de Ajustes) para buscar actualizaciones en GitHub, copiar información de diagnóstico o explorar otras apps de CyberGems.
 
 ---
 
 ## Buscar en Ajustes
 
-- Abre Ajustes con `Ctrl+,`; el buscador de la cabecera recibe el foco al abrir el diálogo, y `Ctrl+F` vuelve a él desde cualquier punto de Ajustes.
+- Abre Ajustes con `Ctrl+,`; el buscador de la barra lateral recibe el foco al abrir el diálogo, y `Ctrl+F` vuelve a él desde cualquier punto de Ajustes.
 - Escribe parte del nombre de un ajuste, su descripción, sección u opción. Se ignoran acentos y mayúsculas, y cada palabra debe coincidir con el mismo ajuste.
 - Los resultados se agrupan por sección. Usa `Flecha arriba` / `Flecha abajo` y `Enter`, o haz clic en un resultado, para ir a esa sección y enfocar el control real.
 - `Esc` limpia una búsqueda con texto y mantiene Ajustes abierto; pulsa `Esc` otra vez con el campo vacío para cerrar Ajustes.

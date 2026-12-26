@@ -44,6 +44,6 @@ En el primer inicio, CyberPDF abre la configuración rápida de tres pasos:
 2. **Ajustes**: establece CyberPDF como lector de PDF predeterminado y elige si quieres restaurar la sesión anterior y recordar la página y el zoom de cada documento
 3. **Listo**: consejos rápidos sobre pestañas y búsqueda de texto (`Ctrl+F`), resaltados y marcadores, y la bandeja en segundo plano
 
-Usa **Omitir**, el botón de cerrar o `Esc` para terminar antes; los perfiles existentes omiten la configuración rápida automáticamente. Todas las opciones se pueden cambiar más adelante en Ajustes (`Ctrl+,`), cuyo buscador de cabecera (`Ctrl+F`) encuentra opciones por nombre, descripción, sección o etiqueta. Para volver a abrirla, usa **Ajustes → General → Configuración rápida → Mostrar configuración rápida**.
+Usa **Omitir**, el botón de cerrar o `Esc` para terminar antes; los perfiles existentes omiten la configuración rápida automáticamente. Todas las opciones se pueden cambiar más adelante en Ajustes (`Ctrl+,`), cuyo buscador en la barra lateral (`Ctrl+F`) encuentra opciones por nombre, descripción, sección o etiqueta. Para volver a abrirla, usa **Ajustes → General → Configuración rápida → Mostrar configuración rápida**.
 
 Después de la configuración, abre un PDF con `Ctrl+O`, arrástralo a la ventana o pasa una ruta por línea de comandos.

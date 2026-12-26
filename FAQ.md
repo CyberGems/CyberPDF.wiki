@@ -30,7 +30,7 @@ Yes. Open Settings and click **Set CyberPDF as default PDF reader**; if Windows 
 
 ## How do I check for updates or inspect diagnostics?
 
-Open **Settings menu -> About...** (or click the CyberPDF logo on the left of the title bar, or **Check for Update...** in the tray menu). The About dialog checks GitHub Releases, lets you copy system diagnostics in one click, and links to the rest of the CyberGems suite.
+Open **More -> Help -> About...** (or click the CyberPDF logo on the left of the title bar, or **Check for Update...** in the tray menu). The About dialog checks GitHub Releases, lets you copy system diagnostics in one click, and links to the rest of the CyberGems suite.
 
 ---
 
